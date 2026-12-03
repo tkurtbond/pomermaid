@@ -32,9 +32,9 @@ DATADIR ?= $(PREFIX)/share/pomermaid
 MANDIR ?= $(PREFIX)/share/man
 MODEL ?= OC
 BUILD := build
-# -trap-heap-exhausted: a NEW that finds no memory stops pomermaid with
-# "heap exhausted" (trap 11), not a NIL pointer met later.
-POCFLAGS ?= -trap-heap-exhausted
+# Since poc 0.16.0 a NEW that finds no memory always stops pomermaid with
+# "heap exhausted" (trap 11), so -trap-heap-exhausted is gone.
+POCFLAGS ?=
 
 # An installed library on POC_LIBRARY_PATH would be taken in place of the
 # one in $(POCLIBDIR).
