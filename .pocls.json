@@ -1,0 +1,4 @@
+{
+  "importPath": ["src", "test", "~/Repos/Oberon/ArgParser", "~/Repos/Oberon/poDateTime/src", "~/Repos/Oberon/poDateTime/src/llvm", "~/Repos/Oberon/Peaseblossom/rtl/llvm"],
+  "arguments": ["-OC"]
+}
